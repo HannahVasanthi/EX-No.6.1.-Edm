@@ -67,7 +67,8 @@ If the components do not fit properly into the slots, it can be moved into the s
 2.<img width="971" height="690" alt="image" src="https://github.com/user-attachments/assets/32e9e6d1-1a1c-41fe-996b-4267982aae68" />
 3.<img width="1006" height="716" alt="image" src="https://github.com/user-attachments/assets/993df1bc-52dd-4828-b8be-58f43333c92f" />
 4.<img width="971" height="701" alt="image" src="https://github.com/user-attachments/assets/1e3e128c-5032-4c6d-a305-287a66d59cbd" />
-5.
+5.<img width="968" height="690" alt="image" src="https://github.com/user-attachments/assets/7ee906b8-34b6-4a86-a05e-609ea35365cc" />
+
 
 
 
